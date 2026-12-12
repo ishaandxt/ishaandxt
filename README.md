@@ -32,19 +32,31 @@ I enjoy building practical applications, exploring emerging technologies, and so
 ![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white)
 ![Pygame](https://img.shields.io/badge/Pygame-228B22?style=for-the-badge)
 
+
 ## Featured Projects
 
-### Earnings Stock Brief Agent
+### [Earnings Brief Agent](https://github.com/ishaandxt/earnings-brief-agent)
 
-An AI-powered agent that analyzes corporate earnings, verifies financial information, and generates structured financial reports.
+An AI-powered financial research agent that generates
+structured, source-backed corporate earnings briefs.
 
-**Focus:** Artificial Intelligence, AI Agents, Financial Analytics
+**Technologies:** RAIA, Generative AI, LLMs
 
-### Sudoku Game
+**Skills:** AI Agent Development, Prompt Engineering,
+Financial Analytics, AI Evaluation
 
-An interactive Python application featuring randomized Sudoku boards, multiple difficulty levels, and a graphical user interface.
+### [Sudoku Game](https://github.com/ishaandxt/sudoku-game)
 
-**Focus:** Python, Pygame, Object-Oriented Programming
+An interactive Sudoku application featuring randomized
+puzzles, multiple difficulty levels, and a graphical
+user interface.
+
+**Technologies:** Python, Pygame, Git
+
+**Role:** Group Leader and Developer
+
+**Skills:** Object-Oriented Programming, Software
+Development, Testing, Debugging, Team Leadership
 
 ## Currently Exploring
 
