@@ -65,9 +65,12 @@ Development, Testing, Debugging, Team Leadership
 - Machine Learning & AI Agents
 - Financial Technology
 
+
 ## Let's Connect
 
-[LinkedIn](https://www.linkedin.com/in/ishaan-dixit/)
+- [Personal Portfolio](https://ishaandxt.github.io/ishaan-dixit-portfolio/)
+- [LinkedIn](https://www.linkedin.com/in/ishaan-dixit/)
+
 
 
 
